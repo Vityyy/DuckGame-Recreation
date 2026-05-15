@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.md">🇺🇸 English</a> | <strong>🇦🇷 Español</strong>
+  <strong>🇦🇷 Español</strong> | <a href="README.md">🇺🇸 English</a>
 </p>
 
 # DuckGame Recreation
